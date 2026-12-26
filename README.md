@@ -33,8 +33,8 @@ Festivo'yu evde ve iş yerinde kullanabilirsin. Satamaz, kiralayamaz, izinsiz da
 
 ### Gizlilik ve destek
 
-- Gizlilik politikası: https://forseti.tr/festivo/gizlilik
-- Destek: info@forseti.tr
+- Gizlilik politikası: https://github.com/ersinyaptaterek/festivo-releases/blob/main/GIZLILIK.md
+- Destek: KEP forseti@hs03.kep.tr veya posta: Duatepe Mah. Bozkurt Cad. No: 9-11 İç Kapı No: 54 Şişli / İstanbul
 
 ## English
 
@@ -67,5 +67,5 @@ You may use Festivo at home and at work. You may not sell, rent, redistribute wi
 
 ### Privacy and support
 
-- Privacy policy: https://forseti.tr/festivo/privacy
-- Support: info@forseti.tr
+- Privacy policy: https://github.com/ersinyaptaterek/festivo-releases/blob/main/PRIVACY.md
+- Support: registered electronic mail (KEP) forseti@hs03.kep.tr or post: Duatepe Mah. Bozkurt Cad. No: 9-11 İç Kapı No: 54 Şişli / İstanbul, Türkiye
