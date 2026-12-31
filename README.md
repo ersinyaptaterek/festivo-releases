@@ -57,6 +57,10 @@ Tasarım Stüdyosu'nda süsleri tuvale sürükle, büyüt, hizala, grupla. Beğe
 
 **Şerit LED Stüdyosu.** Düz ışık çubuklarını ekranın üstüne, altına, sağına, soluna ya da istediğin yere koy. 8 çubuk gövdesi ve 8 hazır düzen var.
 
+<img src="img/kenar-tr.webp" alt="Kenar Işığı: ekranın dört kenarına yapışık gökkuşağı renkli ışık çizgisi" width="100%">
+
+**Kenar Işığı.** Ekranın tam kenarına yapışık bir ışık çizgisi. Kalınlığını, kenarlarını ve hareketini sen seç; açık programların üstünde de görünür, tıklamaları engellemez.
+
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/isiklar-sabit.webp"><img src="img/isiklar.webp" alt="" width="100%"></picture></p>
 
 ## Gece yarısını birlikte sayın

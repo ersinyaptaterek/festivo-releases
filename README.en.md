@@ -57,6 +57,10 @@ In the Design Studio, drag decorations onto the canvas, resize, align and group 
 
 **LED Bar Studio.** Place straight light bars at the top, bottom, left or right of the screen, or anywhere you like. There are 8 bar bodies and 8 ready layouts.
 
+<img src="img/kenar-en.webp" alt="Edge Light: a rainbow line of light right along the four edges of the screen" width="100%">
+
+**Edge Light.** A line of light right at the edge of your screen. Choose its thickness, sides and motion; it shows above open programs too and never blocks clicks.
+
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/isiklar-sabit.webp"><img src="img/isiklar.webp" alt="" width="100%"></picture></p>
 
 ## Count down to midnight
