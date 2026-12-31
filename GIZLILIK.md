@@ -1,7 +1,7 @@
 # Festivo Gizlilik Politikası ve Kişisel Verilerin İşlenmesine İlişkin Aydınlatma Metni
 
-**Yürürlük Tarihi:** 26 Aralık 2026  
-**Sürüm:** 1.0
+**Yürürlük Tarihi:** 31 Aralık 2026  
+**Sürüm:** 1.1
 
 Festivo, kullanıcılarının gizliliğini gözeten ve kişiselleştirme özelliklerini mümkün olduğunca kullanıcının kendi cihazında sunan bir Windows masaüstü uygulamasıdır.
 
@@ -88,6 +88,20 @@ Kullanıcının işletim sistemi, yedekleme yazılımı, bulut senkronizasyon hi
 
 Kurulum sırasında oluşturulan teknik günlükler Windows'un geçici dosyalar klasöründe (%TEMP%) tutulur. Bu dosyalar "Tüm verilerimi sil" seçeneğiyle veya uygulamanın kaldırılmasıyla silinmez; kullanıcı tarafından silinebilir.
 
+### 4.2. Özelliklerin çalışması için cihazınızda okunan bilgiler
+
+Festivo, bazı özelliklerin çalışabilmesi için aşağıdaki bilgileri cihazınızda okur. Bu bilgiler Forseti'ye veya üçüncü kişilere gönderilmez.
+
+| Bilgi | Kullanım amacı | Saklanması |
+|---|---|---|
+| Öndeki programın dosya adı ve tam ekran olup olmadığı | Süslemelerin oyun, sunum veya seçtiğiniz programlar sırasında gizlenmesi ya da duraklatılması | Saklanmaz |
+| Açık programların dosya adları | Otomasyon sayfasında program seçme listesini açtığınızda listenin gösterilmesi | Yalnızca seçtiğiniz programların adı ayarlarınızda saklanır |
+| Pencerelerin ve görev çubuğunun yeri ve boyutu | Süslerin ve karın bunların üzerinde gösterilmesi | Saklanmaz |
+| Masaüstü simgelerinin yeri ve boyutu | Karın simgelerin üzerinde birikmesi. Simgelerin adları ve gösterdikleri dosyalar kaydedilmez | Saklanmaz |
+| Son klavye veya fare kullanımından bu yana geçen süre, kilit, ekran ve pil durumu | Bilgisayar kullanılmadığında süslemelerin duraklatılması. Hangi tuşlara bastığınız bu amaçla okunmaz | Saklanmaz |
+| Duvar kâğıdı resmi | Yalnızca siz istediğinizde resimden renk önerilmesi | Resim kopyalanmaz; uyguladığınız renkler tasarımınızda saklanır |
+| İmlecin altındaki noktanın rengi | Yalnızca ekrandan renk alma aracını açtığınızda renk seçilmesi. Ekran görüntüsü alınmaz | Yalnızca seçtiğiniz renk saklanır |
+
 ## 5. Kullanıcı tarafından eklenen içerikler
 
 Festivo, masaüstü dekorasyonlarını kişiselleştirmeniz amacıyla isim, mesaj, fotoğraf ve benzeri içerikler eklemenize olanak sağlar.
@@ -95,6 +109,8 @@ Festivo, masaüstü dekorasyonlarını kişiselleştirmeniz amacıyla isim, mesa
 Bu içerikler yalnızca kullanıcının seçtiği dekorasyonların oluşturulması ve görüntülenmesi amacıyla kullanılır. Forseti tarafından toplanmaz, incelenmez veya reklam ve analiz faaliyetlerinde kullanılmaz.
 
 Başka kişilere ait fotoğraf, isim veya diğer kişisel bilgilerin Festivo içerisinde kullanılması durumunda, kullanıcıların ilgili kişilerin haklarına ve yürürlükteki mevzuata uygun hareket etmeleri gerekir.
+
+Tasarımınızı paylaşmak veya verilerinizi yedeklemek için oluşturduğunuz dosyalar seçtiğiniz konuma kaydedilir. Paylaşım dosyasına isim, mesaj ve fotoğraflar yalnızca siz işaretlerseniz eklenir; bütün verilerinizi dışa aktardığınız dosya ise bunları içerir. Bu dosyalar "Tüm verilerimi sil" seçeneğiyle veya uygulamanın kaldırılmasıyla silinmez ve kiminle paylaşıldıkları sizin sorumluluğunuzdadır.
 
 ## 6. İnternet bağlantısı ve güncelleme denetimi
 
@@ -120,7 +136,7 @@ Otomatik güncelleme denetimini Festivo'nun **Güncellemeler** bölümünden dil
 
 Güncelleme denetiminin kapatılması, Festivo'nun temel kullanım ve kişiselleştirme özelliklerini etkilemez.
 
-Festivo, güncelleme denetimi kapsamında yeni sürümler hakkında bilgilendirme yapar. Kullanıcının talebi üzerine ilgili indirme sayfasını varsayılan internet tarayıcısında açabilir. Güncelleme denetimi tek başına yeni sürümün otomatik olarak indirilmesine veya kurulmasına neden olmaz.
+Festivo, güncelleme denetimi kapsamında yeni sürümler hakkında bilgilendirme yapar. Güncelleme denetimi tek başına yeni sürümün indirilmesine veya kurulmasına neden olmaz. Uygulama içi güncellemenin sunulduğu sürümlerde, siz güncellemeyi başlattığınızda Festivo kurulum dosyasını GitHub'dan indirir; bu sırada 6.1. bölümde belirtilen bağlantı bilgileri GitHub tarafından işlenebilir. İndirilen dosya cihazınızdaki uygulama verileri klasöründe tutulur. Dilerseniz indirme sayfasını varsayılan internet tarayıcınızda açabilirsiniz.
 
 ### 6.3. GitHub hizmetleri
 

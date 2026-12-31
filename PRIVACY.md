@@ -1,7 +1,7 @@
 # Festivo Privacy Policy and Information Notice on the Processing of Personal Data
 
-**Effective Date:** 26 December 2026  
-**Version:** 1.0
+**Effective Date:** 31 December 2026  
+**Version:** 1.1
 
 Festivo is a Windows desktop application that respects its users' privacy and provides its personalization features on the user's own device as far as possible.
 
@@ -86,6 +86,20 @@ If the user's operating system, backup software, cloud synchronization service o
 
 Technical logs created during installation are kept in the Windows temporary files folder (%TEMP%). These files are not deleted by the "Delete all my data" option or by uninstalling the application; they can be deleted by the user.
 
+### 4.2. Information read on your device to make features work
+
+Festivo reads the following information on your device so that certain features can work. This information is not sent to Forseti or to third parties.
+
+| Information | Purpose | Storage |
+|---|---|---|
+| File name of the program in front and whether it is full screen | Hiding or pausing decorations during games, presentations or programs you choose | Not stored |
+| File names of open programs | Showing the list when you open the program picker on the Automation page | Only the names of the programs you choose are stored in your settings |
+| Position and size of windows and the taskbar | Showing decorations and snow on them | Not stored |
+| Position and size of desktop icons | Letting snow settle on icons. The names of icons and the files they point to are not recorded | Not stored |
+| Time since the keyboard or mouse was last used; lock, display and battery status | Pausing decorations while the computer is not in use. The keys you press are not read for this purpose | Not stored |
+| Wallpaper picture | Suggesting colors from the picture, only when you ask for it | The picture is not copied; colors you apply are stored in your design |
+| Color of the point under the cursor | Picking a color, only when you open the screen color picker. No screenshot is taken | Only the color you choose is stored |
+
 ## 5. Content added by the user
 
 Festivo allows you to add names, messages, photos and similar content to personalize your desktop decorations.
@@ -93,6 +107,8 @@ Festivo allows you to add names, messages, photos and similar content to persona
 This content is used only to create and display the decorations chosen by the user. It is not collected or examined by Forseti, nor used in advertising or analysis activities.
 
 If photos, names or other personal information belonging to other people are used in Festivo, users must act in accordance with the rights of those people and with applicable law.
+
+Files you create to share a design or back up your data are saved in the location you choose. Names, messages and photos are added to a sharing file only if you select them; the file with all your exported data does contain them. These files are not deleted by "Delete all my data" or by uninstalling the application, and you are responsible for who you share them with.
 
 ## 6. Internet connection and update checks
 
@@ -118,7 +134,7 @@ You can turn off automatic update checks at any time in the **Updates** section 
 
 Turning off update checks does not affect Festivo's core usage and personalization features.
 
-As part of the update check, Festivo provides information about new versions. At the user's request, it can open the relevant download page in the default web browser. An update check does not by itself cause a new version to be downloaded or installed automatically.
+As part of the update check, Festivo informs you about new versions. The update check alone does not cause a new version to be downloaded or installed. In versions that offer in-app updates, Festivo downloads the setup file from GitHub when you start the update; during this, GitHub may process the connection information described in section 6.1. The downloaded file is kept in the application data folder on your device. If you prefer, you can open the download page in your default web browser.
 
 ### 6.3. GitHub services
 
