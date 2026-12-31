@@ -1,7 +1,7 @@
 # Festivo Privacy Policy and Information Notice on the Processing of Personal Data
 
 **Effective Date:** 31 December 2026  
-**Version:** 1.1
+**Version:** 1.2
 
 Festivo is a Windows desktop application that respects its users' privacy and provides its personalization features on the user's own device as far as possible.
 
@@ -99,6 +99,8 @@ Festivo reads the following information on your device so that certain features 
 | Time since the keyboard or mouse was last used; lock, display and battery status | Pausing decorations while the computer is not in use. The keys you press are not read for this purpose | Not stored |
 | Wallpaper picture | Suggesting colors from the picture, only when you ask for it | The picture is not copied; colors you apply are stored in your design |
 | Color of the point under the cursor | Picking a color, only when you open the screen color picker. No screenshot is taken | Only the color you choose is stored |
+
+While the "Lights follow music" setting is on, Festivo measures only the level of the sound going to your speakers; it does not use the microphone, and it does not record or send the sound. This setting is off by default.
 
 ## 5. Content added by the user
 

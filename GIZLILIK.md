@@ -1,7 +1,7 @@
 # Festivo Gizlilik Politikası ve Kişisel Verilerin İşlenmesine İlişkin Aydınlatma Metni
 
 **Yürürlük Tarihi:** 31 Aralık 2026  
-**Sürüm:** 1.1
+**Sürüm:** 1.2
 
 Festivo, kullanıcılarının gizliliğini gözeten ve kişiselleştirme özelliklerini mümkün olduğunca kullanıcının kendi cihazında sunan bir Windows masaüstü uygulamasıdır.
 
@@ -101,6 +101,8 @@ Festivo, bazı özelliklerin çalışabilmesi için aşağıdaki bilgileri cihaz
 | Son klavye veya fare kullanımından bu yana geçen süre, kilit, ekran ve pil durumu | Bilgisayar kullanılmadığında süslemelerin duraklatılması. Hangi tuşlara bastığınız bu amaçla okunmaz | Saklanmaz |
 | Duvar kâğıdı resmi | Yalnızca siz istediğinizde resimden renk önerilmesi | Resim kopyalanmaz; uyguladığınız renkler tasarımınızda saklanır |
 | İmlecin altındaki noktanın rengi | Yalnızca ekrandan renk alma aracını açtığınızda renk seçilmesi. Ekran görüntüsü alınmaz | Yalnızca seçtiğiniz renk saklanır |
+
+"Işıklar müziğe eşlik etsin" ayarı açıkken Festivo, hoparlöre giden sesin yalnızca düzeyini ölçer; mikrofon kullanmaz, sesi kaydetmez ve göndermez. Bu ayar varsayılan olarak kapalıdır.
 
 ## 5. Kullanıcı tarafından eklenen içerikler
 

@@ -45,7 +45,7 @@ In the Design Studio, drag decorations onto the canvas, resize, align and group 
 <table>
   <tr>
     <td width="50%" valign="top"><img src="img/agaclar-en.webp" alt="Tree Studio" width="100%"><br><b>Tree Studio</b><br>20 tree models, 32 kinds of ornaments. Put names on baubles and hang photos.</td>
-    <td width="50%" valign="top"><img src="img/led-en.webp" alt="LED Studio" width="100%"><br><b>LED Studio</b><br>39 light effects, 24 bulb models. Draw your own string of lights with the mouse.</td>
+    <td width="50%" valign="top"><img src="img/led-en.webp" alt="LED Studio" width="100%"><br><b>LED Studio</b><br>40 light effects, 24 bulb models. Draw your own string of lights with the mouse.</td>
   </tr>
   <tr>
     <td width="50%" valign="top"><img src="img/noel-baba-en.webp" alt="Santa and friends" width="100%"><br><b>Santa and friends</b><br>12 Santas, 13 wandering characters. Dress Santa, give him words, let him decorate your tree.</td>
@@ -60,6 +60,8 @@ In the Design Studio, drag decorations onto the canvas, resize, align and group 
 <img src="img/kenar-en.webp" alt="Edge Light: a rainbow line of light right along the four edges of the screen" width="100%">
 
 **Edge Light.** A line of light right at the edge of your screen. Choose its thickness, sides and motion; it shows above open programs too and never blocks clicks.
+
+**Sound and Music.** The fireplace crackles, the sleigh jingles past and a bell rings at midnight. Play the pieces made for Festivo or add your own music, and let the lights follow it if you like. Sound is off at first launch and no microphone is used.
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/isiklar-sabit.webp"><img src="img/isiklar.webp" alt="" width="100%"></picture></p>
 

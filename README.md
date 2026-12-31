@@ -45,7 +45,7 @@ Tasarım Stüdyosu'nda süsleri tuvale sürükle, büyüt, hizala, grupla. Beğe
 <table>
   <tr>
     <td width="50%" valign="top"><img src="img/agaclar-tr.webp" alt="Ağaç Stüdyosu" width="100%"><br><b>Ağaç Stüdyosu</b><br>20 ağaç modeli, 32 süs türü. Toplara isim yaz, fotoğraf as.</td>
-    <td width="50%" valign="top"><img src="img/led-tr.webp" alt="LED Stüdyosu" width="100%"><br><b>LED Stüdyosu</b><br>39 ışık efekti, 24 ampul modeli. Kendi ışık hattını fareyle çiz.</td>
+    <td width="50%" valign="top"><img src="img/led-tr.webp" alt="LED Stüdyosu" width="100%"><br><b>LED Stüdyosu</b><br>40 ışık efekti, 24 ampul modeli. Kendi ışık hattını fareyle çiz.</td>
   </tr>
   <tr>
     <td width="50%" valign="top"><img src="img/noel-baba-tr.webp" alt="Noel Baba ve arkadaşları" width="100%"><br><b>Noel Baba ve arkadaşları</b><br>12 Noel Baba, 13 gezen karakter. Giydir, konuştur, ağacını süslesin.</td>
@@ -60,6 +60,8 @@ Tasarım Stüdyosu'nda süsleri tuvale sürükle, büyüt, hizala, grupla. Beğe
 <img src="img/kenar-tr.webp" alt="Kenar Işığı: ekranın dört kenarına yapışık gökkuşağı renkli ışık çizgisi" width="100%">
 
 **Kenar Işığı.** Ekranın tam kenarına yapışık bir ışık çizgisi. Kalınlığını, kenarlarını ve hareketini sen seç; açık programların üstünde de görünür, tıklamaları engellemez.
+
+**Ses ve Müzik.** Şömine çıtırdar, kızak zilleriyle geçer, gece yarısında çan çalar. Festivo için hazırlanmış parçaları dinle ya da kendi müziğini ekle; istersen ışıklar da müziğe eşlik etsin. Ses ilk açılışta kapalıdır, mikrofon kullanılmaz.
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/isiklar-sabit.webp"><img src="img/isiklar.webp" alt="" width="100%"></picture></p>
 
